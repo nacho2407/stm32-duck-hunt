@@ -283,7 +283,7 @@ public class GameManager: MonoBehaviour
             
             yield return StartCoroutine(duck.fall());
 
-            yield return StartCoroutine(dog.getDuck(duck_cur_pos.x));
+            yield return StartCoroutine(dog.getDuck(duck.getCurPos().x));
         }
         else if(_shots == 0)
         {
