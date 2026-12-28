@@ -8,13 +8,13 @@
 
 [부산대학교 정보컴퓨터공학부](https://cse.pusan.ac.kr/cse/index.do)
 
-![screenshot0.png](./docs/screenshot0.png)
+![0.jpg](./docs/media/0.jpg)
 
-![gameplay.gif](./docs/gameplay.gif)
+![1.jpg](./docs/media/1.jpg)
 
-![embedded_board_and_bluetooth_app.jpg](./docs/embedded_board_and_bluetooth_app.jpg)
+![2.gif](./docs/media/2.gif)
 
-![zapeer.jpg](./docs/zapper.jpg)
+![game-2.gif](./game/Docs/media/game-2.gif)
 
 
 ## 🎮 프로젝트 소개

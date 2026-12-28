@@ -1,14 +1,10 @@
 # 🦆 STM32 Duck Hunt
 
-![screenshot0.png](./Docs/screenshot0.png)
+![game-0.png](./Docs/media/game-0.png)
 
-![screenshot1.png](./Docs/screenshot1.png)
+![game-1.png](./Docs/media/game-1.png)
 
-![screenshot2.png](./Docs/screenshot2.png)
-
-![gameplay.gif](./Docs/gameplay.gif)
-
-- Gameplay Video: [gameplay_vid.mp4](./Docs/gameplay_vid.mp4)
+![game-2.gif](./Docs/media/game-2.gif)
 
 Unity로 구현한 게임 Duck Hunt입니다. STM32 시리얼 통신을 통한 센서 입력 기반 슈팅 메커니즘을 포함합니다.
 
