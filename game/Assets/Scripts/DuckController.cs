@@ -53,7 +53,8 @@ public class DuckController: MonoBehaviour
         Vector3 bl = cam.ViewportToWorldPoint(new Vector3(0f, 0f, zDist)); // bottom-left
         Vector3 tr = cam.ViewportToWorldPoint(new Vector3(1f, 1f, zDist)); // top-right
 
-        // 이미지 크기 보간
+        // 이미지 크기 보정
+        // sprite size compensation
         Vector2 ext = _sr.bounds.extents;
 
         float minX = bl.x + ext.x;
@@ -62,16 +63,19 @@ public class DuckController: MonoBehaviour
         float maxY = tr.y - ext.y;
 
         // 방향
+        // direction
         float xSign = (Random.value < 0.5f) ? -1f : 1f;
         float ySign = 1f;
 
         // 기울기
+        // slope
         float xMag = Random.Range(0.6f, 1.0f);
         float yMag = Random.Range(0.4f, 1.0f);
 
         _curDir = new Vector3(xSign * xMag, ySign * yMag, 0f).normalized;
 
         const float horizThreshold = 0.35f; // y가 이 값보다 작으면 DuckFlyingH 애니메이션 사용
+                                            // use the DuckFlyingH animation if y is below this value
 
         float elapsed = 0f;
 
@@ -90,6 +94,7 @@ public class DuckController: MonoBehaviour
             bool bounced = false;
 
             // 좌우 경계
+            // left and right bounds
             if (pos.x <= minX)
             {
                 pos.x = minX;
@@ -104,6 +109,7 @@ public class DuckController: MonoBehaviour
             }
 
             // 상하 경계
+            // top and bottom bounds
             if (pos.y <= minY && _curState == DuckState.flying)
             {
                 pos.y = minY;
@@ -118,12 +124,14 @@ public class DuckController: MonoBehaviour
             }
 
             // 수치 안정화
+            // numerical stabilization
             if (bounced)
             {
                 _curDir = _curDir.normalized;
                 _curState = DuckState.flying;
             }
             // 랜덤 방향 전환
+            // random direction change
             else if(elapsed >= 1.0f && Random.value <= (0.01f + GameManager.Instance.getDuckSpeed() * 0.001f))
             {
                 _as.clip = duckQuackAudioClip;

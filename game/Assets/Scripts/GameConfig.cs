@@ -6,7 +6,8 @@ public class GameConfig: MonoBehaviour
 
     public string port = "COMX";
     public int baudRate = 115200;
-    public int threshold = -20; // 이후 조정
+    public int threshold = -20; // 기본값, 설정 화면에서 변경 가능
+                                // default value, adjustable on the settings screen
 
     void Awake()
     {

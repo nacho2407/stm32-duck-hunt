@@ -108,6 +108,7 @@ public class GameManager: MonoBehaviour
     {
 #if UNITY_EDITOR
         // 에디터에서 게임을 실행하는 경우
+        // when running the game in the editor
         UnityEditor.EditorApplication.isPlaying = false;
 #else
         Application.Quit();
@@ -150,6 +151,8 @@ public class GameManager: MonoBehaviour
 
         turnOnBlackscreen();
 
+        // 컨트롤러로 쏠 때 보드가 밝기를 재는 시간(120 ms)과 같은 암전 시간
+        // same blackout time as the board's brightness measurement for controller shots (120 ms)
         yield return new WaitForSeconds(0.12f);
 
         bool isHit = false;
@@ -234,6 +237,8 @@ public class GameManager: MonoBehaviour
 
     private int scoreUp()
     {
+        // _strict는 첫 발에 연속으로 맞힌 횟수
+        // _strict is the number of consecutive first-shot hits
         int new_score = (100 + (int) _duckSpeed * 10) * (_shots + 1) + _strict * 100;
 
         _score += new_score;
@@ -259,6 +264,8 @@ public class GameManager: MonoBehaviour
 
         serialAmbientText.GetComponent<TMP_Text>().text = (initVal - testVal).ToString();
 
+        // 센서 값은 밝을수록 낮으므로, 암전된 뒤에도 값이 크게 오르지 않으면 흰 히트 박스를 겨눈 것으로 판정
+        // sensor values are lower in brighter light, so if the value does not rise much after the blackout, the gun is aimed at the white hit box
         bool isHit = initVal - testVal >= GameConfig.Instance.threshold;
 
         turnOffBlackscreen();

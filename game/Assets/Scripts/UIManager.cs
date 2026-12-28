@@ -64,7 +64,9 @@ public class UIManager: MonoBehaviour
 
 #if !UNITY_STANDALONE_OSX
         // macOS 빌드는 시리얼 통신을 지원하지 않으므로 연결 생략
+        // skip the connection because the macOS build does not support serial communication
         // 빌드할 때마다 코드를 바꾸지 않기 위한 플랫폼 분기
+        // platform branch to avoid changing the code for every build
         if (!SerialManagerWin64.Instance.isSerialOpened()) {
             SerialManagerWin64.Instance.openSerial();
         }

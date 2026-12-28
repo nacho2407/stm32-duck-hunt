@@ -15,6 +15,8 @@ public class SerialManagerWin64: MonoBehaviour
     private SerialPort _sp;
     private Thread _readThread;
     private bool _running = false;
+    // Unity API는 메인 스레드에서만 쓸 수 있으므로, 수신 스레드가 넣은 메시지를 Update()에서 처리
+    // Unity APIs are only available on the main thread, so messages queued by the read thread are handled in Update()
     private ConcurrentQueue<string> _msgQueue = new ConcurrentQueue<string>();
 
     void Awake()
@@ -122,6 +124,8 @@ public class SerialManagerWin64: MonoBehaviour
     {
         while (true)
         {
+            // 보드가 블루투스로 앱에 넘기는 점수와 남은 탄 수
+            // score and remaining shots, passed on to the app by the board over Bluetooth
             _sp.WriteLine("TYPE=200;SCORE=" + GameManager.Instance.getScore() + ";SHOTS=" + GameManager.Instance.getShots());
 
             yield return new WaitForSeconds(0.5f);
