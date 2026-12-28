@@ -147,7 +147,7 @@ public class SerialManagerWin64: MonoBehaviour
 
                 break;
             default:
-                Debug.Log("[SerialManager] Unknown Message Recieved: " + msg);
+                Debug.Log("[SerialManager] Unknown Message Received: " + msg);
 
                 break;
         }
