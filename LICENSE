@@ -1,0 +1,63 @@
+Copyright (c) 2025 장민준(Jang Minjun) 및 각 기여자
+
+이 저장소는 학부 임베디드시스템설계및실험 강의에서 진행한 팀 프로젝트를 담고 있습니다. 이 프로젝트는 Nintendo와 관련이 없으며, Nintendo의 공식 승인을 받지 않았습니다. 제3자가 만든 것을 제외한 이 저장소의 코드와 자료에 대한 저작권은 이를 작성한 장민준과 각 기여자에게 귀속되며, 각 기여자는 자신이 작성한 부분에 대한 저작권을 가집니다. 기여자는 git 커밋 기록과 README에서 확인하실 수 있습니다.
+
+이 저장소의 코드와 자료 중 장민준이 작성한 부분은 아래 영문 부분에 첨부한 MIT 라이선스로 공개합니다. 장민준이 작성한 부분이란 git 커밋 기록에 작성자가 Jang Minjun(jmj0ok@gmail.com)으로 기록된 변경분을 말하며, 파일의 이동, 이름 변경, 저장소 병합을 위한 커밋은 해당 파일의 원래 작성자를 바꾸지 않습니다. 단, 루트 README의 미디어 파일과 임베디드, 앱 README는 이 범위에서 제외합니다.
+
+다른 기여자가 작성한 부분에 대해 장민준은 어떠한 권리도 주장하지 않으며, 이용 허락을 부여하지도 않습니다. 해당 부분을 이용하시려면 해당 기여자에게 별도 허락을 받으셔야 합니다.
+
+서드파티 라이브러리와 SDK, 제3자가 만든 에셋(폰트, 스프라이트, 사운드 등), Unity가 제공하는 파일, 강의에서 제공한 코드와 자료는 각 권리자의 조건을 따릅니다. 게임 README에 별도의 조건이 적혀 있는 경우에는 그 조건이 우선합니다.
+
+릴리즈로 제공하는 실행 파일에는 Unity 런타임과 제3자의 라이브러리, 에셋이 함께 들어 있습니다. 이러한 부분에는 MIT 라이선스가 적용되지 않으며, 각 권리자의 조건을 따릅니다.
+
+이 저장소에는 프로젝트에 함께 참여하신 팀원분들의 코드와 자료가 포함되어 있습니다. 본인의 기여분이 게시되는 것에 이의가 있으시거나 기여자 표기의 수정을 원하시는 경우 아래 연락처로 알려 주시면, 확인 후 비공개 처리, 삭제, 표기 수정 등의 조치를 하겠습니다.
+
+이 저장소의 내용과 실행 파일은 있는 그대로 제공됩니다. 법이 허용하는 범위에서 저작권자는 어떠한 보증도 하지 않으며, 이용으로 인해 발생한 손해에 대해 책임지지 않습니다.
+
+이용 허락 요청이나 기여자 관련 요청은 장민준(jmj0ok@gmail.com)에게 연락해 주시기 바랍니다.
+
+---
+
+Copyright (c) 2025 Jang Minjun and contributors
+
+This repository contains a team project carried out in the undergraduate course Embedded System Design & Lab. This project is not affiliated with Nintendo and is not officially endorsed by Nintendo. Except for third-party materials, the copyright in the code and materials in this repository belongs to their authors, Jang Minjun and the other contributors, and each contributor retains the copyright in their own contributions. Contributors can be identified through the git commit history and the README.
+
+The portions of the code and materials in this repository authored by Jang Minjun are released under the MIT License included below. These portions consist of the changes recorded in the git commit history with Jang Minjun (jmj0ok@gmail.com) as the author, and commits that move or rename files or merge repositories do not change the original authorship of those files. However, the media files in the root README and the embedded and app READMEs are excluded from this scope.
+
+Jang Minjun claims no rights in, and grants no license to, the portions authored by other contributors. Any use of those portions requires separate permission from the respective contributors.
+
+Third-party libraries and SDKs, third-party assets (including fonts, sprites, and sounds), files provided by Unity, and code and materials provided by the course are governed by the terms of their respective rights holders. If the game README states different terms, those terms apply.
+
+The release executables contain the Unity runtime and third-party libraries and assets. The MIT License does not apply to those parts, which are governed by the terms of their respective rights holders.
+
+This repository contains code and materials created by the team members who took part in the project. If you are a contributor and object to the publication of your contributions, or would like your attribution corrected, please contact Jang Minjun at the address below. Upon verification, appropriate action will be taken, such as making the relevant content private, removing it, or correcting the attribution.
+
+The contents and executables in this repository are provided "as is," without warranty of any kind, express or implied. To the extent permitted by law, the copyright holders shall not be liable for any damages arising from their use.
+
+For permission requests or contributor-related requests, please contact Jang Minjun (jmj0ok@gmail.com).
+
+In the MIT License below, "the Software" refers only to the portions authored by Jang Minjun as described above.
+
+---
+
+MIT License
+
+Copyright (c) 2025 Jang Minjun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
