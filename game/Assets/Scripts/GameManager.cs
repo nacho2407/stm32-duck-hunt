@@ -124,17 +124,17 @@ public class GameManager: MonoBehaviour
         _duckSpeed = initialDuckSpeed;
         _strict = 0;
 
-        // if (SerialManagerWin64.Instance.isSerialOpened())
-        // {
-        //     serialAmbientText.SetActive(true);
-        //     scoreText.SetActive(false);
-        // }
-        // else
-        // {
+        if (SerialManagerWin64.Instance.isSerialOpened())
+        {
+            serialAmbientText.SetActive(true);
+            scoreText.SetActive(false);
+        }
+        else
+        {
             serialAmbientText.SetActive(false);
             scoreText.SetActive(true);
             scoreText.GetComponent<TMP_Text>().text = _score.ToString();
-        // }
+        }
 
         _curStatus = GameStatus.wait;
         yield return StartCoroutine(dog.findDuck());

@@ -62,9 +62,13 @@ public class UIManager: MonoBehaviour
 
         _as.Play();
 
-        // if (!SerialManagerWin64.Instance.isSerialOpened()) {
-        //     SerialManagerWin64.Instance.openSerial();
-        // }
+#if !UNITY_STANDALONE_OSX
+        // macOS 빌드는 시리얼 통신을 지원하지 않으므로 연결 생략
+        // 빌드할 때마다 코드를 바꾸지 않기 위한 플랫폼 분기
+        if (!SerialManagerWin64.Instance.isSerialOpened()) {
+            SerialManagerWin64.Instance.openSerial();
+        }
+#endif
         
         mainPanel.SetActive(false);
 

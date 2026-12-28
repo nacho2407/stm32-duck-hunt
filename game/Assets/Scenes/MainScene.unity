@@ -912,7 +912,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 239705462}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 162299b4aec100b4b82f0ab1af32af80, type: 3}
   m_Name: 
@@ -1081,7 +1081,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &304004170
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6171,7 +6171,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4579202276204550781, guid: a04afb1a87c90ae4aa772b489227978f, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -275
+      value: -200
       objectReference: {fileID: 0}
     - target: {fileID: 4579202276204550781, guid: a04afb1a87c90ae4aa772b489227978f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
