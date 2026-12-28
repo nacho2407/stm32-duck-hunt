@@ -25,6 +25,9 @@ public class SerialIPC: MonoBehaviour
     {
         _initVal = initVal;
         _initValInit = true;
+
+        // 판정하지 않는 동안 받은 측정값이 다음 사격에 쓰이는 것 방지
+        _testValInit = false;
     }
 
     public int getInitVal()
