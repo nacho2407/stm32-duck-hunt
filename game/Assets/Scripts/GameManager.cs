@@ -51,9 +51,6 @@ public class GameManager: MonoBehaviour
 
         _cam = Camera.main;
         _as = GetComponent<AudioSource>();
-
-        // 테스트
-        // gameStart();
     }
 
     void Update()

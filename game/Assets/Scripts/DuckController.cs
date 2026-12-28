@@ -32,13 +32,6 @@ public class DuckController: MonoBehaviour
         _sr = GetComponent<SpriteRenderer>();
         _anim = GetComponent<Animator>();
         _as = GetComponent<AudioSource>();
-
-        // 테스트
-        // _curState = DuckState.shot;
-        // StartCoroutine(fly());
-        // StartCoroutine(flyAway());
-        // shot();
-        // StartCoroutine(fall());
     }
 
     public IEnumerator fly()

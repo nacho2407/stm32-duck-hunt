@@ -20,11 +20,6 @@ public class DogController: MonoBehaviour
         _sr = GetComponent<SpriteRenderer>();
         _anim = GetComponent<Animator>();
         _as = GetComponent<AudioSource>();
-
-        // 테스트
-        // StartCoroutine(findDuck());
-        // StartCoroutine(getDuck(0.0f));
-        // StartCoroutine(laughing());
     }
 
     public IEnumerator findDuck()
