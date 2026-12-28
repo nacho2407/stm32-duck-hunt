@@ -248,6 +248,8 @@ public class GameManager: MonoBehaviour
 
     private IEnumerator serialHitTest(int initVal)
     {
+        _as.Play();
+
         _shots--;
 
         _curStatus = GameStatus.wait;
