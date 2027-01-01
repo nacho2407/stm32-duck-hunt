@@ -4702,7 +4702,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Baud Rate(Defalut: 115200)'
+  m_text: 'Baud Rate(Default: 115200)'
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: 95f79435c4e66ae4f95ddfee9eddd46f, type: 2}
   m_sharedMaterial: {fileID: 2941558049066592417, guid: 95f79435c4e66ae4f95ddfee9eddd46f, type: 2}
